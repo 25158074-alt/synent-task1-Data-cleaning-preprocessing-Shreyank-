@@ -1,5 +1,7 @@
 # synent-task1-Data-cleaning-preprocessing-Shreyank-
 ### Task 1 – Data Analysis Video Script
+Problem statement-
+Clean and prepare raw data for analysis. 
 
 Opening
 
